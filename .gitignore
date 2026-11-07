@@ -3,8 +3,6 @@
 # have to be committed here.
 
 # Never commit secrets, anywhere in the tree.
-.env
-.env.*
 *.key
 *.pem
 
@@ -23,3 +21,5 @@ __pycache__/
 
 # scratch / conversation samples
 conv.txt
+config.bat
+node_modules

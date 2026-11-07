@@ -13,6 +13,8 @@ Extraction keeps only the article body. Google's devsite wraps content in
 `devsite-article` and marks navigation with `nocontent`; without those filters the
 output is mostly site chrome.
 """
+import utils.transport
+import utils.session
 import argparse
 import hashlib
 import json
